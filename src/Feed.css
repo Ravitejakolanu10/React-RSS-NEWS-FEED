@@ -1,0 +1,33 @@
+.feed-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.feed-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.feed-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #222;
+  line-height: 1.4;
+}
+
+.feed-link {
+  text-decoration: none;
+  font-weight: 500;
+  color: #0078ff;
+  transition: color 0.3s ease;
+}
+
+.feed-link:hover {
+  color: #0055cc;
+}
+
+
